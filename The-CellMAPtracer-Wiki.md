@@ -6,4 +6,4 @@ This wiki contains a couple of R markdown files that supplement the CellMAPtrace
 - Characterize the heterogeneity between daughter cells
 - Highlight the changes in the profiles of directionality and speed across the cell cycle phases
 
-Please click on the files on the sidebar to begin. You can simply read the pages or use their inputs on your own interactive R session.
+Please click on the files on the sidebar to begin. The sidebar may be located on  the right or at the bottom, depending on how large your screen is. You can simply read the pages or use their inputs on your own interactive R session.
