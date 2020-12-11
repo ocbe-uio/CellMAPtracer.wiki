@@ -1,0 +1,6 @@
+![Figure 1](https://github.com/ocbe-uio/CellMAPtracer/blob/master/Wiki/1.jpg)
+**Figure 1**: CellMAPtracer workflow. (a) CellMAPtracer front window, where users can load either a TIFF image stack or calculated tracks by clicking on it or nearby. (b) Starting the tracking process by clicking on “Track Single Cell” button. (c) Selecting the cell to be tracked. (d) Tracking window, where users can run the automated tracking and monitor it step-wisely. (e) Marking a cell division by clicking on the “Cell Division” button.
+
+
+![Figure 2](https://github.com/ocbe-uio/CellMAPtracer/blob/master/Wiki/2.jpg)
+**Figure 2**: CellMAPtracer FUCCI plug-in workflow. (a) The front window of the FUCCI, plug-in where users need to load the RGB-TIFF image stack and its corresponding tracking data resulted from CellMAPtracer. The desired method for predicting the cell cycle phases should be selected as well. (b) The signals’ inspection window, where users can monitor for each cell the signal of each channel and evaluate the predicted cell cycle phase. (c) An interactive signal plot for cell # 10.1.2 showing the signal profile for each channel across the cell cycle phases. (d) External trajectory analysis showing the speed profile of cell # 10.1.2 across the cell cycle phases. The analysis was done in R based on the attached codes.
