@@ -18,6 +18,6 @@ This wiki contains a couple of R markdown files that supplement the CellMAPtrace
 
 The "Supplementary material" page contains a couple of images that complement the CellMAPtracer scientific paper (undergoing submission process).
 
-# How to navigate
+# How to navigate the Wiki
 
 Please click on the files on the sidebar to begin. The sidebar may be located on  the right or at the bottom, depending on how large your screen is. You can simply read the pages or use their inputs on your own interactive R session.
