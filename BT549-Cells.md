@@ -141,7 +141,7 @@ legend(
 )
 ```
 
-![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/Wiki/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-4-1.png)
+![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/WikiSourceCode/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-4-1.png)
 
 Characterizing the trajectory movement of a population of Dividing Daughter BT549 cells
 ---------------------------------------------------------------------------------------
@@ -184,7 +184,7 @@ p + stat_summary(
 )
 ```
 
-![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/Wiki/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-6-1.png)
+![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/WikiSourceCode/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-6-1.png)
 
 ### Speed
 
@@ -219,7 +219,7 @@ p + stat_summary(
 )
 ```
 
-![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/Wiki/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-7-1.png)
+![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/WikiSourceCode/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-7-1.png)
 
 ### Correlation Analysis
 
@@ -258,7 +258,7 @@ text(18, 1875, "r= 0.62",cex = 1.5)
 text(19, 1750, "P< 0.001",cex = 1.5)
 ```
 
-![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/Wiki/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-8-1.png)
+![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/WikiSourceCode/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-8-1.png)
 
 #### Finding the correlation between doubling time and Directionality
 
@@ -295,7 +295,7 @@ text(19, 0.65, "r= -0.14", cex=1)
 text(19.4, 0.6, "P= 0.057", cex=1)
 ```
 
-![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/Wiki/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-9-1.png)
+![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/WikiSourceCode/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-9-1.png)
 
 #### Finding the correlation between doubling time and Average Speed
 
@@ -331,7 +331,7 @@ text(40.1, 60, "r= -0.12",cex=1)
 text(40, 57, "P= 0.1",cex=1)
 ```
 
-![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/Wiki/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-10-1.png)
+![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/WikiSourceCode/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-10-1.png)
 
 Section 2: Plotting the lineage tree
 ====================================
@@ -453,7 +453,7 @@ plot(
 )
 ```
 
-![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/Wiki/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-13-1.png)
+![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/WikiSourceCode/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-13-1.png)
 
 Section 3: Generation plot for all the data
 ===========================================
@@ -513,7 +513,7 @@ barplot(
 box()
 ```
 
-![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/Wiki/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-14-1.png)
+![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/WikiSourceCode/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-14-1.png)
 
 Section 4: Heterogeneity between daughter cells
 ===============================================
@@ -701,7 +701,7 @@ boxplot(
 )
 ```
 
-![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/Wiki/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-19-1.png)
+![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/WikiSourceCode/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-19-1.png)
 
 Computing the Time Diffrence between divisions of BT549 daughter cells
 ----------------------------------------------------------------------
@@ -757,7 +757,7 @@ boxplot(
 )
 ```
 
-![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/Wiki/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-22-1.png)
+![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/WikiSourceCode/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-22-1.png)
 
 Violin plot
 -----------
@@ -777,4 +777,4 @@ p <- ggplot(Da, aes(x=Group, y=TD)) +
 p + stat_summary(fun.data=data_summary,geom ="pointrange", color="red", size=1)
 ```
 
-![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/Wiki/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-23-1.png)
+![](https://raw.githubusercontent.com/ocbe-uio/CellMAPtracer/master/WikiSourceCode/BT549_trajectory_analysis_files/figure-markdown_github/unnamed-chunk-23-1.png)
